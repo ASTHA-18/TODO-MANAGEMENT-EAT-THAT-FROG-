@@ -1,0 +1,1 @@
+require('dotenv').config(): This looks for a file named .env in the root directory of your project, reads all the variables defined inside it (like your DATABASE_URL), and injects them into Node.js's global process.env object so your app can use them securely.
